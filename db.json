@@ -1,0 +1,61 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "role": "admin",
+      "nom": "Diallo",
+      "prenom": "Mamadou",
+      "matricule": "DG001",
+      "password": "1234"
+    },
+    {
+      "id": 1781385386295,
+      "role": "client",
+      "nom": "lo",
+      "prenom": "oumy",
+      "email": "oumylo@gmail.com",
+      "password": "123456"
+    },
+    {
+      "id": 1781392052669,
+      "role": "client",
+      "nom": "lo",
+      "prenom": "nafi",
+      "email": "nafi@gmail.com",
+      "password": "123456"
+    },
+    {
+      "id": 1781396091122,
+      "role": "client",
+      "nom": "lo",
+      "prenom": "lala",
+      "email": "lala@gmail.com",
+      "password": "123456"
+    },
+    {
+      "id": 1781398468231,
+      "role": "gerant_station",
+      "nom": "lo",
+      "prenom": "station",
+      "matricule": "Station1",
+      "station": "moubour",
+      "password": "1234"
+    },
+    {
+      "id": 1781448058658,
+      "role": "chauffeur",
+      "nom": "lo",
+      "prenom": "chaufeur",
+      "matricule": "chaufeur1",
+      "password": "1234"
+    },
+    {
+      "id": 1781473626293,
+      "role": "chauffeur",
+      "nom": "lo",
+      "prenom": "Chaufeur",
+      "matricule": "chaufeur2",
+      "password": "123456"
+    }
+  ]
+}
